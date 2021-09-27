@@ -8,7 +8,7 @@ Example Config:
 config-interface:
     title: PixelHunt # The title of the GUI for /hunt
     height: 3 # The height of the GUI (number of rows)
-    fill-type: BLOCK # The type of background item fill (BLOCK OR ALTERNATING [Alternating requires 2 items in the fillter-items list])
+    fill-type: BLOCK # The type of background item fill (https://github.com/Pixelmon-Development/API/wiki/GUI-Settings)
     filler-items: # The items used to fill the background of the GUI
         one:
             type: minecraft:stained_glass_pane
