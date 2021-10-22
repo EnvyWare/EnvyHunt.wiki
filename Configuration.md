@@ -32,7 +32,7 @@ hunts: # The section that defines all the different difficulties of hunt
         allow-evolutions: true # If evolutions of the species are allowed (true = easier)
         require-gender: false # If a specific gender should be required
         require-growth: false # If a specified growth (or number of growths) should be required
-        numer-of-possible-growths: 2 # Number of growths to accept
+        number-of-possible-growths: 2 # Number of growths to accept
         require-nature: false # If the nature (or natures) should be required
         number-of-possible-natures: 2 # Number of natures to accept
         require-iv-percentage: false # If an IV percentage should be required
@@ -58,7 +58,7 @@ hunts: # The section that defines all the different difficulties of hunt
         allow-evolutions: true
         require-gender: true
         require-growth: true
-        numer-of-possible-growths: 2
+        number-of-possible-growths: 2
         require-nature: true
         number-of-possible-natures: 2
         require-iv-percentage: true
